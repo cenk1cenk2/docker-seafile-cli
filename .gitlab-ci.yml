@@ -110,7 +110,7 @@ update-docker-hub-readme:
   stage: post
   extends: .update-docker-hub-readme
   variables:
-    README_DESCRIPTION: |
+    README_SHORT_DESCRIPTION: |
       Seafile client inside a Docker container that can continuously synchronize multiple libraries.
   needs:
     - job: container
